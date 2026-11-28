@@ -9,3 +9,5 @@
 
 Cuando haya una versión nueva, el botón dice **ACTUALIZAR**: un clic y listo.
 No incluye archivos del juego: cada uno usa su propia copia.
+
+Qué trae cada versión: **[CAMBIOS.md](CAMBIOS.md)**.
