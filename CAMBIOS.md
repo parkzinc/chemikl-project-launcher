@@ -1,5 +1,8 @@
 # Cambios
 
+## 2026.11.28-1938
+- El launcher ahora muestra estas novedades abajo de los botones.
+
 ## 2026.11.28-1934
 - Los árboles y arbustos ya no desaparecen a lo lejos: ahora se ven en toda la distancia.
 - Cálculos más exactos en los efectos visuales (menos detalles raros en la imagen).
