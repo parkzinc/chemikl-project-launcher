@@ -7,6 +7,10 @@
 4. **Examinar** (juego): buscá tu `game_scarlett_master.exe`.
 5. **JUGAR**.
 
+> ⚠️ **No abras `game_scarlett_master.exe` con doble clic.** Ese archivo es de Xbox: abierto solo, Windows da errores como *"no se encontró xmem.dll"* o *"d3d12_xs.dll"*. El juego se abre **solo con el botón JUGAR** del launcher.
+>
+> Si al tocar JUGAR la ventana negra muestra un error, sacale una foto y mandásela a Chemikl.
+
 Cuando haya una versión nueva, el botón dice **ACTUALIZAR**: un clic y listo.
 No incluye archivos del juego: cada uno usa su propia copia.
 
