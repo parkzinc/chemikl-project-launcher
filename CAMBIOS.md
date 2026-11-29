@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026.11.29-1643
+- Un poco más de fps: menos trabajo del procesador en cada frame (copias de memoria más rápidas y menos consultas a Windows).
+- Placas de 12 GB o más: usan hasta el 88% de su memoria antes de pasar datos a la RAM de la PC (menos bajones en el mundo abierto).
+- Frame generation DLSS más limpio (menos errores en la imagen).
+- Menos cierres del juego por falta de memoria, y deja de avisar falta de memoria cuando hay RAM libre.
+- Las texturas de los interiores cargan antes (menos pantallas negras al entrar).
+- Arena de las playas e islas bien dibujada.
+- Cinemáticas más suaves.
+
 ## 2026.11.29-0138
 - Arreglado un cierre del juego después de un rato de jugar (se apagaron dos ajustes que lo provocaban, sin perder fps).
 
