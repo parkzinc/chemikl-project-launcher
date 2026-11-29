@@ -1,5 +1,8 @@
 # Cambios
 
+## 2026.11.29-0138
+- Arreglado un cierre del juego después de un rato de jugar (se apagaron dos ajustes que lo provocaban, sin perder fps).
+
 ## 2026.11.29-0137
 - Si el juego se cierra enseguida o con un error, la ventana negra queda abierta con el mensaje: sacale una foto y mandásela a Chemikl.
 - Aviso: no abrir game_scarlett_master.exe directamente (da errores de xmem.dll y d3d12_xs.dll). El juego se abre solo con JUGAR.
