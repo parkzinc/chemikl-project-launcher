@@ -1,5 +1,11 @@
 # Cambios
 
+## 2026.11.30-1722
+- Menos trabajo de CPU por frame: la memoria que no cambio ya no se vuelve a revisar entera.
+- Las texturas cargan antes en PCs con bastante RAM (antes se frenaban aunque sobrara memoria).
+- Colores corregidos en algunas texturas que se veian demasiado claras o con pocos tonos oscuros.
+- Arreglo de sonidos que se cortaban o terminaban mal.
+
 ## 2026.11.30-1454
 - Menos caida de fps al girar la camara: cuando el juego escribe memoria, solo se rehace lo que esa escritura toca.
 - Descompresion de texturas con menos trabajo extra por textura.
