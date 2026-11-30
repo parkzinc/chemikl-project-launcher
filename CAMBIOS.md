@@ -1,5 +1,8 @@
 # Cambios
 
+## 2026.11.30-0138
+- Menos congelamientos: si la placa se traba esperando algo, el juego sigue en vez de quedarse colgado (sobre todo en las cargas).
+
 ## 2026.11.29-2126
 - Controles nuevos estilo GTA V: a pie y en vehiculo cambian solos al subir o bajar con F (si quedan al reves, Bloq Mayus).
 - Las teclas se cambian ADENTRO del juego con F5 (se guardan solas). La guia esta en controles.txt.
