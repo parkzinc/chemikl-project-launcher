@@ -1,5 +1,10 @@
 # Cambios
 
+## 2026.11.30-1454
+- Menos caida de fps al girar la camara: cuando el juego escribe memoria, solo se rehace lo que esa escritura toca.
+- Descompresion de texturas con menos trabajo extra por textura.
+- Pequenas mejoras de CPU al leer texturas y al ordenar copias a la placa.
+
 ## 2026.11.30-0518
 - Texturas que tardan en cargar (reflejos de autos y otras) se ven grises en vez de negras o de colores raros.
 - Con la placa llena, las texturas cargan en version chica en vez de quedar vacias o mostrar otra textura (caras blancas o verdes, autos verdes).
