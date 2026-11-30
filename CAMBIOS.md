@@ -1,5 +1,11 @@
 # Cambios
 
+## 2026.11.30-1848
+- Las escenas llegan a su velocidad normal mucho antes despues de cargar (antes tardaba unos segundos en estabilizarse).
+- Menos trabajo de CPU por frame revisando texturas.
+- Sonido procesado mas rapido.
+- Arreglo de algunas texturas que no se cargaban.
+
 ## 2026.11.30-1758
 - Al tocar JUGAR, antes de abrir el juego se preparan los shaders que ya usaste en partidas anteriores. Despues de cada actualizacion (o de actualizar el driver de la placa) eso tarda unos minutos la primera vez; despues son segundos. Menos tirones en la carga y al empezar a jugar.
 
