@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026.11.29-2126
+- Controles nuevos estilo GTA V: a pie y en vehiculo cambian solos al subir o bajar con F (si quedan al reves, Bloq Mayus).
+- Las teclas se cambian ADENTRO del juego con F5 (se guardan solas). La guia esta en controles.txt.
+- Click izquierdo y derecho juntos ahora funcionan (LT + RT, por ejemplo para centrarte).
+- Mas hilos del procesador para preparar cada frame, segun tu PC.
+- Agua sin bloques oscuros.
+- Arreglos de texturas, terreno y sombreado.
+
 ## 2026.11.29-1643
 - Un poco más de fps: menos trabajo del procesador en cada frame (copias de memoria más rápidas y menos consultas a Windows).
 - Placas de 12 GB o más: usan hasta el 88% de su memoria antes de pasar datos a la RAM de la PC (menos bajones en el mundo abierto).
