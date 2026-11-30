@@ -1,5 +1,8 @@
 # Cambios
 
+## 2026.11.30-1758
+- Al tocar JUGAR, antes de abrir el juego se preparan los shaders que ya usaste en partidas anteriores. Despues de cada actualizacion (o de actualizar el driver de la placa) eso tarda unos minutos la primera vez; despues son segundos. Menos tirones en la carga y al empezar a jugar.
+
 ## 2026.11.30-1722
 - Menos trabajo de CPU por frame: la memoria que no cambio ya no se vuelve a revisar entera.
 - Las texturas cargan antes en PCs con bastante RAM (antes se frenaban aunque sobrara memoria).
