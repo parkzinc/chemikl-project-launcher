@@ -1,5 +1,11 @@
 # Cambios
 
+## 2026.11.30-0340
+- Arreglo de texturas que se ponian verde fuerte o negras (autos y otras cosas).
+- Partes de los autos que desaparecian un segundo despues de verse.
+- DLSS con menos manchas al mover la camara.
+- Recomendado: DLSS en Performance (en Balanced la cara de Jason se puede ver mal).
+
 ## 2026.11.30-0138
 - Menos congelamientos: si la placa se traba esperando algo, el juego sigue en vez de quedarse colgado (sobre todo en las cargas).
 
