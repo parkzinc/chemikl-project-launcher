@@ -1,5 +1,8 @@
 # Cambios
 
+## 2026.11.30-1948
+- Las texturas grandes se preparan mas rapido antes de pasar a la placa (cargas un poco mas agiles).
+
 ## 2026.11.30-1848
 - Las escenas llegan a su velocidad normal mucho antes despues de cargar (antes tardaba unos segundos en estabilizarse).
 - Menos trabajo de CPU por frame revisando texturas.
