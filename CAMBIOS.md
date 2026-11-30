@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026.11.30-0518
+- Texturas que tardan en cargar (reflejos de autos y otras) se ven grises en vez de negras o de colores raros.
+- Con la placa llena, las texturas cargan en version chica en vez de quedar vacias o mostrar otra textura (caras blancas o verdes, autos verdes).
+- Descompresion de texturas mas rapida (en Ryzen 7000/8000 y otros con AVX-512, hasta 3 veces) y con el orden correcto de detalles en algunas texturas.
+- El mapa del menu ya no congela el juego unos 10 segundos por frame.
+- Menos trabajo de la placa por frame para detectar cambios en memoria.
+- Algunas particulas que antes no aparecian ahora se ven.
+
 ## 2026.11.30-0340
 - Arreglo de texturas que se ponian verde fuerte o negras (autos y otras cosas).
 - Partes de los autos que desaparecian un segundo despues de verse.
