@@ -1,5 +1,11 @@
 # Cambios
 
+## 2026.12.01-1920
+
+- Mas fps: el juego hace menos trabajo inutil por cuadro (menos carga para el procesador).
+- Arreglada una fuga de memoria de la placa de video: se iba llenando con el tiempo, el juego se ponia cada vez mas lento y podia terminar en "device removed".
+- Si se te cuelga la placa: apaga RAY TRACING en el menu F1 (es experimental y muy pesado).
+
 ## 2026.12.01-0025
 
 - Mas fps: el juego tiene prioridad en la placa de video y en Windows, y se comparan menos datos por cuadro.
