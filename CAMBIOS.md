@@ -1,5 +1,11 @@
 # Cambios
 
+## 2026.11.30-2207
+- Menos tirones y trabas mientras se carga la ciudad (al manejar y al girar la camara).
+- Menos parpadeo de superficies: mantienen su textura hasta que llega la nueva, en vez de verse grises un instante.
+- Las texturas pasan menos tiempo borrosas.
+- Shaders con menos instrucciones para la placa. La primera vez que abras esta version, la preparacion de shaders tarda unos minutos.
+
 ## 2026.11.30-1948
 - Las texturas grandes se preparan mas rapido antes de pasar a la placa (cargas un poco mas agiles).
 
