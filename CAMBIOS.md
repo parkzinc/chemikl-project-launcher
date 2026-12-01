@@ -1,5 +1,11 @@
 # Cambios
 
+## 2026.12.01-0025
+
+- Mas fps: el juego tiene prioridad en la placa de video y en Windows, y se comparan menos datos por cuadro.
+- Arreglado un error en las copias de memoria que podia colgar la placa de video ("device removed").
+- La preparacion de shaders vuelve a tardar unos minutos la primera vez.
+
 ## 2026.11.30-2207
 - Menos tirones y trabas mientras se carga la ciudad (al manejar y al girar la camara).
 - Menos parpadeo de superficies: mantienen su textura hasta que llega la nueva, en vez de verse grises un instante.
