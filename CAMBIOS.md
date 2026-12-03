@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026.12.03-1755
+
+- Arreglado un cierre del juego que podia pasar en cualquier momento (venia de una opcion de la version anterior).
+- Mas fps en zonas pesadas (por ejemplo el capitulo 2): la placa espera menos por cuadro.
+- Con pocos fps el juego ya no va en camara lenta: mantiene su velocidad real.
+- Arreglos de shaders y de texturas que se veian viejas un instante.
+- Si se cuelga la placa ("device removed") o se cierra el juego, el log ahora guarda mas datos para ver por que.
+
 ## 2026.12.01-1920
 
 - Mas fps: el juego hace menos trabajo inutil por cuadro (menos carga para el procesador).
