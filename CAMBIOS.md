@@ -1,5 +1,10 @@
 # Cambios
 
+## 2026.12.04-1928
+
+- Se fueron los puntitos brillantes y el velo palido en los interiores (polvo y humo iluminados como si estuvieran al aire libre). Funciona con la luz ambiente del menu F1 activada.
+- Un poco mas de fps: algunas texturas se copian en un paso en vez de dos.
+
 ## 2026.12.04-1901
 
 - Mas fps reales en zonas pesadas: la imagen se manda a la pantalla en paralelo y la placa de video casi no espera entre tareas.
