@@ -1,5 +1,12 @@
 # Cambios
 
+## 2026.12.04-1901
+
+- Mas fps reales en zonas pesadas: la imagen se manda a la pantalla en paralelo y la placa de video casi no espera entre tareas.
+- Usa menos memoria RAM (hasta un par de GB menos).
+- Menos parpadeo en arboles y objetos.
+- La luz ambiente del menu F1 (para interiores oscuros) ahora cuesta menos a la placa.
+
 ## 2026.12.03-1755
 
 - Arreglado un cierre del juego que podia pasar en cualquier momento (venia de una opcion de la version anterior).
