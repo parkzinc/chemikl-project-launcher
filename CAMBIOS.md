@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026.12.06-0326
+
+- **Menos cierres del juego despues de jugar un rato largo** ("device removed"): arreglos de la placa de video que vienen de larp (memoria que se liberaba mientras la placa la seguia usando, copias sin sincronizar y un shader que se podia trabar).
+- Agua sin mosaicos raros en algunas zonas.
+- Si el juego se cierra igual, el log ahora guarda exactamente en que se trabo la placa: mandaselo a Chemikl (`%APPDATA%\GimzzyLarp\logs\play.log`).
+- La primera vez que abras esta version puede volver a compilar shaders un rato. No lo cierres.
+- Si se corta el sonido: en la carpeta `gimzzy`, abri `options.ini` y poné `audio_gain = 1`.
+
 ## 2026.12.05-2350
 
 - **Cambio grande: ahora el juego corre con GIMZZY** en vez de la version anterior. Se ve mucho mejor (1440p, mas distancia de dibujado, mas detalle) y se siente mas fluido.
