@@ -1,5 +1,11 @@
 # Cambios
 
+## 2026.12.06-1423
+
+- **Sonido que se entrecortaba despues de jugar un rato largo:** arreglos de audio que vienen de larp. El sonido ya no espera a que se terminen de preparar los demas sonidos, y queda fijo en la memoria RAM para que Windows no lo mande al disco.
+- Arreglado el audio de las llamadas por telefono.
+- Si el sonido se corta igual, avisale a Chemikl. Tambien podes probar `audio_gain = 1` en `options.ini` (carpeta `gimzzy`).
+
 ## 2026.12.06-0326
 
 - **Menos cierres del juego despues de jugar un rato largo** ("device removed"): arreglos de la placa de video que vienen de larp (memoria que se liberaba mientras la placa la seguia usando, copias sin sincronizar y un shader que se podia trabar).
