@@ -1,5 +1,16 @@
 # Cambios
 
+## 2026.12.05-2350
+
+- **Cambio grande: ahora el juego corre con GIMZZY** en vez de la version anterior. Se ve mucho mejor (1440p, mas distancia de dibujado, mas detalle) y se siente mas fluido.
+- **Tu partida se pasa sola** la primera vez que tocas JUGAR.
+- **La primera vez tarda mucho:** compila shaders ("Compiling pipelines", puede ser media hora o mas). No lo cierres. Despues arranca rapido.
+- Si tenes placa NVIDIA, te pregunta una vez si queres hacer un ajuste del driver que evita que el juego se cierre solo a los pocos minutos. Recomendado: si.
+- Nueva opcion en el launcher: **Juego con joystick** (muestra los botones de Xbox en vez de las teclas de la PC).
+- En el juego, **F10** abre el menu (DLSS/FSR, frame generation y mas).
+- Arreglado: el juego a veces dejaba de guardar la partida.
+- Necesita unos 12 GB libres en la carpeta de instalacion (para los shaders).
+
 ## 2026.12.04-1928
 
 - Se fueron los puntitos brillantes y el velo palido en los interiores (polvo y humo iluminados como si estuvieran al aire libre). Funciona con la luz ambiente del menu F1 activada.

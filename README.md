@@ -14,4 +14,12 @@
 Cuando haya una versión nueva, el botón dice **ACTUALIZAR**: un clic y listo.
 No incluye archivos del juego: cada uno usa su propia copia.
 
+**La primera vez** que tocás JUGAR, el juego compila shaders ("Compiling pipelines") y tarda mucho (media hora o más). No lo cierres: las siguientes veces arranca rápido. Necesita unos 12 GB libres.
+
+**¿Jugás con joystick?** Marcá *Juego con joystick* en el launcher y vas a ver los botones de Xbox en vez de las teclas.
+
 Qué trae cada versión: **[CAMBIOS.md](CAMBIOS.md)**.
+
+---
+
+Corre con **GIMZZY**, una versión de larp (GPL-3.0-or-later), con arreglos nuestros. El código con nuestros cambios está en **[fuente-gimzzy.zip](fuente-gimzzy.zip)**; las licencias van dentro de la carpeta `gimzzy` de cada instalación.
