@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026.12.09-0514
+
+- **GIMZZY V4:** la version nueva de GIMZZY. Anda bastante mas fluida y se cierra menos que la anterior.
+- **Tu partida y tus ajustes se copian solos** la primera vez que tocas JUGAR (quedan en `%APPDATA%\GimzzyLarpV4`; la carpeta de la version anterior queda como estaba).
+- La primera vez vuelve a compilar shaders ("Compiling pipelines") y puede tardar bastante. No lo cierres.
+- Puede que algunos objetos se vean azulados cuando estan delante del agua. Es un detalle conocido de larp y todavia no tiene arreglo.
+- Si el juego se cierra, manda el log a Chemikl: `%APPDATA%\GimzzyLarpV4\logs\play.log`.
+
 ## 2026.12.06-1423
 
 - **Sonido que se entrecortaba despues de jugar un rato largo:** arreglos de audio que vienen de larp. El sonido ya no espera a que se terminen de preparar los demas sonidos, y queda fijo en la memoria RAM para que Windows no lo mande al disco.
