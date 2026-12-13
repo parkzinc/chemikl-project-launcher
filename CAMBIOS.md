@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026.12.13-1708
+
+- **Ahora es VODKA 0.7.0** en lugar de GIMZZY. VODKA es otra version de larp, con muchos arreglos de estabilidad, de reflejos, de sombras y del manejo con teclado.
+- **Tu partida se copia sola** la primera vez que tocas JUGAR. Queda en `%APPDATA%\VodkaChemikl`. La de GIMZZY no se toca.
+- Los ajustes arrancan de cero: DLSS en modo performance y frame generation x2. Se cambian en el juego con F10.
+- Con **Joystick** marcado, los botones en pantalla quedan siempre los del joystick.
+- La primera vez vuelve a compilar shaders ("Compiling pipelines") y puede tardar bastante. No lo cierres.
+- Si el juego se cierra, manda el log a Chemikl: `%APPDATA%\VodkaChemikl\logs\play.log`.
+
 ## 2026.12.09-0514
 
 - **GIMZZY V4:** la version nueva de GIMZZY. Anda bastante mas fluida y se cierra menos que la anterior.
