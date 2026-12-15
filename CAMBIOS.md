@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026.12.14-2138
+
+- **TrueKeys: teclado y mouse de verdad.** Cada tecla hace la accion del juego segun lo que estes haciendo (a pie, apuntando, en auto, en avion, en menus). El mouse mueve la camara, el mapa y la rueda de armas, y los botones en pantalla muestran teclas. Se instala solo la primera vez que tocas JUGAR sin Joystick.
+- Las teclas se cambian en `truekeys.ini`, en la carpeta del juego. Los cambios se aplican al toque, sin reiniciar. Mapa de controles: https://fivenine.github.io/truekeys/
+- **Con Joystick marcado** se juega como siempre: TrueKeys se saca solo y vuelve la proxima vez que juegues con teclado.
+- **Shaders mas rapido:** con 24 GB de RAM o mas, la compilacion de shaders usa mas nucleos del procesador.
+- Algunos antivirus pueden avisar por TrueKeys (`truekeys.dll`), porque reemplaza un archivo del juego y lee el teclado. Es codigo abierto (`fuente-truekeys.zip` en esta repo).
+
 ## 2026.12.13-1708
 
 - **Ahora es VODKA 0.7.0** en lugar de GIMZZY. VODKA es otra version de larp, con muchos arreglos de estabilidad, de reflejos, de sombras y del manejo con teclado.
