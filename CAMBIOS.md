@@ -1,5 +1,16 @@
 # Cambios
 
+## 2026.12.20-1523
+
+- **Ahora es VODKA 0.8.1**, la ultima version oficial. Tu partida sigue igual (`%APPDATA%\VodkaChemikl`).
+- **Muy importante, contra los cierres ("device removed")**: la primera vez que toques JUGAR te va a preguntar por el **ajuste de NVIDIA**. Decile que **Si** y acepta el permiso de administrador. Te lo pide de nuevo aunque ya lo hayas hecho, porque ahora el juego se llama `vodka.exe`. Sin esto la 0.8.1 se cierra sola cada media hora.
+- **ViceCam: la camara del auto como quieras, con flechas 3D en el GPS.** Adentro de un auto: **Av Pag** la prende y apaga, **Re Pag** abre su menu, el mouse mira alrededor.
+- **VISE 0.9.1**: lo que hace andar a ViceCam. Trae su propio menu de trucos y opciones.
+- **TrueKeys 0.6.2**: arregla el mouse en la meditacion de Jason y otros minijuegos. Shift corre mientras apuntas, V apunta con la mira, R pega con el arma. Si nunca cambiaste teclas, se pasan solas a las nuevas (el `truekeys.ini` viejo queda guardado al lado).
+- **Las casas (Homestead) se instalan aparte**: su autor pide que no se suba a otro lado. Baja el **Homestead Installer** de https://git.gtahub.st/seven/homestead-installer/releases/latest y elegi la carpeta `vodka\mods` de donde instalaste Chemikl Project. En el juego: pausa en mundo libre y entra a **Homestead** debajo de Ajustes (o **H** en la pausa). Guarda a mano despues de comprar una casa.
+- La primera vez vuelve a compilar shaders ("Compiling pipelines") y puede tardar bastante. No lo cierres.
+- Si el juego se cierra, manda el log a Chemikl: `%APPDATA%\VodkaChemikl\logs\play.log`.
+
 ## 2026.12.14-2138
 
 - **TrueKeys: teclado y mouse de verdad.** Cada tecla hace la accion del juego segun lo que estes haciendo (a pie, apuntando, en auto, en avion, en menus). El mouse mueve la camara, el mapa y la rueda de armas, y los botones en pantalla muestran teclas. Se instala solo la primera vez que tocas JUGAR sin Joystick.
